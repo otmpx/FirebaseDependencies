@@ -1,0 +1,23 @@
+{
+  "name": "com.elenrothgames.firebasedependencies",
+  "version": "13.4.0",
+  "displayName": "Firebase Dependencies",
+  "description": "Packages required for Firebase features",
+  "unity": "6000.0",
+  "unityRelease": "59f2",
+  "documentationUrl": "https://developers.google.com/unity/packages",
+  "changelogUrl": "https://example.com/changelog.html",
+  "licensesUrl": "https://example.com/licensing.html",
+  "dependencies": {
+ },
+ "keywords": [
+    "keyword1",
+    "keyword2",
+    "keyword3"
+  ],
+  "author": {
+    "name": "Unity",
+    "email": "unity@example.com",
+    "url": "https://www.unity3d.com"
+  }
+}
